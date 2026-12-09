@@ -47,9 +47,9 @@ class NLPAnalysisResult(BaseModel):
 
 
 # 3. ส่วนหัวของแอปและข้อมูลผู้พัฒนา (ตามเกณฑ์ Assignment)
-st.title("📚 VocabLens: เครื่องมือวิเคราะห์บทความและสกัดคำศัพท์เชิงลึก")
+st.title("📚 VocabLens: เครื่องมือวิเคราะห์บทความและสกัดคำศัพท์")
 st.markdown(
-    "**พัฒนาโดย:** `Theerawich Maneerattanasak` | **Powered by:** Google Gemini API & Streamlit"
+    "**พัฒนาโดย:** `Theerawich Maneerattanasak` | **รายวิชา:** Basic Programming For NLP"
 )
 st.divider()
 
